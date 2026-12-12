@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "songs": [
+    {
+      "id": "a1-let-her-go",
+      "title": "Let Her Go",
+      "artist": "Passenger",
+      "level": "A1",
+      "status": "published",
+      "duration": 252,
+      "bpm": 75,
+      "genre": "Acoustic Folk",
+      "youtubeId": "RBumgq5yVrA",
+      "lrcFile": "a1-let-her-go.lrc",
+      "defaultOffset": 0
+    },
+    {
+      "id": "a1-just-the-way-you-are",
+      "title": "Just the Way You Are",
+      "artist": "Bruno Mars",
+      "level": "A1",
+      "status": "published",
+      "duration": 220,
+      "bpm": 109,
+      "genre": "Pop",
+      "youtubeId": "LjhCEhWiKXk",
+      "lrcFile": "a1-just-the-way-you-are.lrc",
+      "defaultOffset": 0
+    },
+    {
+      "id": "a1-yellow",
+      "title": "Yellow",
+      "artist": "Coldplay",
+      "level": "A1",
+      "status": "published",
+      "duration": 266,
+      "bpm": 87,
+      "genre": "Soft Rock",
+      "youtubeId": "yKNxeF4KMsY",
+      "lrcFile": "a1-yellow.lrc",
+      "defaultOffset": 0
+    }
+  ]
+}
